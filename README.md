@@ -1,1 +1,1 @@
-Vue + Vite + JavaScript 脚手架
+Vue + Vite + JavaScript + shadcn-vue脚手架
