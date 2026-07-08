@@ -2,7 +2,7 @@
 
 ## 项目概况
 
-Vue 3 + Vite 8 + Tailwind CSS v4 脚手架项目，纯 JavaScript（无 TypeScript）。项目名含 "shadcn-vue"，但尚未安装 shadcn-vue 组件库。
+Vue 3 + Vite 8 + Tailwind CSS v4 + shadcn-vue 脚手架项目，纯 JavaScript（无 TypeScript）。
 
 ## 命令
 
@@ -18,10 +18,10 @@ pnpm preview    # 预览生产构建
 
 - **包管理器**：pnpm（lockfile: `pnpm-lock.yaml`）
 - **语言**：JavaScript，ESM 模式（`"type": "module"`）
-- **路径别名**：`@` → `./src`（在 `vite.config.js` 中配置）
+- **路径别名**：`@` → `./src`（在 `vite.config.js` 和 `jsconfig.json` 中配置）
 - **入口**：`src/main.js` → `App.vue`
 
-## Tailwind CSS v4 注意事项
+## Tailwind CSS v4
 
 项目使用 Tailwind CSS v4，与 v3 有重大差异：
 
@@ -30,6 +30,25 @@ pnpm preview    # 预览生产构建
 - **无 `tailwind.config.js`** — 主题配置通过 CSS `@theme` 指令完成
 - 自定义颜色、间距等应在 CSS 中使用 `@theme {}` 声明
 
-## shadcn-vue 集成状态
+## shadcn-vue
 
-`components.json` 不存在，`package.json` 中无 shadcn-vue 相关依赖。如需添加 shadcn-vue 组件，需先完成初始化配置。
+已初始化：`components.json` 存在（style: `new-york`，无 TypeScript，icon library: `lucide`）。
+
+shadcn-vue 依赖已安装：`class-variance-authority`、`clsx`、`tailwind-merge`、`@lucide/vue`、`tw-animate-css`。
+
+`src/lib/utils.js` 提供 `cn()` 工具函数（clsx + tailwind-merge）。
+
+添加新组件：`pnpx shadcn-vue add <component-name>`
+
+`components.json` 中的别名映射：
+
+| 别名 | 路径 |
+|------|------|
+| `@/components` | `src/components` |
+| `@/components/ui` | UI 组件目录 |
+| `@/lib` | `src/lib` |
+| `@/composables` | `src/composables` |
+
+## CSS 主题变量
+
+`src/styles/main.css` 包含完整的 shadcn-vue 主题变量（`:root` 和 `.dark`），使用 oklch 色彩空间。暗色模式通过 `.dark` 类切换（`@custom-variant dark (&:is(.dark *))`）。
