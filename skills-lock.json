@@ -49,6 +49,12 @@
       "skillPath": "skills/vue/SKILL.md",
       "computedHash": "9c241141e07e836e4f0537c63e8f929fba3767c2997250be38e699f19b75e3f2"
     },
+    "vue-router": {
+      "source": "hairyf/skills",
+      "sourceType": "github",
+      "skillPath": "skills/vue-router/SKILL.md",
+      "computedHash": "39de08e32938478ca0911f2038ca4f69e81eb6d53acfe084dca92140baee7eff"
+    },
     "vue-router-best-practices": {
       "source": "antfu/skills",
       "sourceType": "github",
