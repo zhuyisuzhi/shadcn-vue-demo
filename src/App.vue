@@ -2,5 +2,5 @@
 </script>
 
 <template>
-    <div class="bg-red-500">你好</div>
+    <div class="bg-red-500">Vue + Vite + JavaScript 脚手架</div>
 </template>
