@@ -1,0 +1,19 @@
+{
+    "vue-js模板": {
+        "prefix": "vue-js",
+        "body": [
+            "<script setup>",
+            "",
+            "</script>",
+            "",
+            "<template>",
+            "",
+            "</template>",
+            "",
+            "<style scoped>",
+            "",
+            "</style>"
+        ],
+        "description": "vue-js模板"
+    }
+}
