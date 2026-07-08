@@ -38,7 +38,7 @@ shadcn-vue 依赖已安装：`class-variance-authority`、`clsx`、`tailwind-mer
 
 `src/lib/utils.js` 提供 `cn()` 工具函数（clsx + tailwind-merge）。
 
-添加新组件：`pnpx shadcn-vue add <component-name>`
+添加新组件：`pnpx shadcn-vue add <component-name>`（组件会自动安装到 `src/components/ui/`，该目录目前不存在，添加第一个组件时会自动创建）
 
 `components.json` 中的别名映射：
 
@@ -52,3 +52,9 @@ shadcn-vue 依赖已安装：`class-variance-authority`、`clsx`、`tailwind-mer
 ## CSS 主题变量
 
 `src/styles/main.css` 包含完整的 shadcn-vue 主题变量（`:root` 和 `.dark`），使用 oklch 色彩空间。暗色模式通过 `.dark` 类切换（`@custom-variant dark (&:is(.dark *))`）。
+
+字体通过 Google Fonts CDN 加载 Inter（`@import url(...)` 在文件顶部）。
+
+## 参考资料
+
+`.agents/skills/` 目录包含各技术栈的参考文档（vue, vite, vue-router, pinia, tailwindcss, shadcn-vue 等），遇到框架 API 问题时可查阅。
